@@ -1,0 +1,22 @@
+# ---- Core numerical libraries ----
+numpy
+scipy
+
+# ---- Computer Vision ----
+opencv-python
+opencv-contrib-python
+
+# ---- YOLO Detector (Ultralytics) ----
+ultralytics
+torch
+torchvision
+
+# ---- Visualization ----
+matplotlib
+
+# ---- Utility packages ----
+pyyaml
+tqdm
+
+# ---- Optional (for experimenting with dataframes) ----
+pandas
